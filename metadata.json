@@ -1,0 +1,6 @@
+{
+  "name": "Claw-link",
+  "description": "Unified AI messaging workspace, visual media search, and ThreadVault Markdown archiver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
